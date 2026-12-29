@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17112d">
+  <title>Литература + вайб</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">✦</span> Литература <b>+ вайб</b></a>
+    <span class="top-note">ТВОЯ КНИЖНАЯ АТМОСФЕРА</span>
+  </header>
+
+  <main>
+    <section class="account-panel" id="accountPanel">
+      <div class="account-copy">
+        <span class="small-label">ТВОЙ ЛИЧНЫЙ ПРОФИЛЬ</span>
+        <h2 id="accountHeading">Создай свой книжный профиль</h2>
+        <p id="accountMessage">Сохраняй любимые книги на этом устройстве. Это демо-вход для первой версии.</p>
+      </div>
+      <form id="accountForm" class="account-form">
+        <input id="accountName" placeholder="Имя пользователя" autocomplete="username" required>
+        <input id="accountEmail" type="email" placeholder="Электронная почта" autocomplete="email" required>
+        <input id="accountPassword" type="password" placeholder="Пароль (от 6 символов)" autocomplete="new-password" minlength="6" required>
+        <div class="account-actions">
+          <button type="submit" id="registerButton">Зарегистрироваться</button>
+          <button type="button" class="account-login" id="loginButton">Войти</button>
+        </div>
+      </form>
+      <button type="button" class="logout hidden" id="logoutButton">Выйти из профиля</button>
+      <p class="account-warning">Важно: в этой первой версии профиль хранится только в браузере на этом устройстве. Не используй настоящий или важный пароль. Для защищённых аккаунтов понадобится подключить серверную авторизацию.</p>
+    </section>
+    <section class="hero">
+      <div class="eyebrow"><span></span> ЧИТАЙ. СЛУШАЙ. ПОГРУЖАЙСЯ.</div>
+      <h1>Истории, которые<br><em>оживают.</em></h1>
+      <p class="intro">Найди книгу, познакомься с её сюжетом и послушай краткое содержание.</p>
+
+      <form id="searchForm" class="search-panel">
+        <label for="bookTitle">Название книги</label>
+        <input id="bookTitle" autocomplete="off" placeholder="Например, Муму" required>
+        <label for="bookAuthor">Автор</label>
+        <input id="bookAuthor" autocomplete="off" placeholder="Например, Иван Тургенев">
+        <button type="submit" id="searchButton"><span>Найти книгу</span><span>↗</span></button>
+      </form>
+      <p class="privacy-note">Поиск по открытым книжным каталогам · бесплатно</p>
+    </section>
+
+    <section class="results-section">
+      <div class="section-heading"><div><span class="small-label">ТВОЯ ПОДБОРКА</span><h2>Книжная полка</h2></div><span class="book-count" id="resultCount">ПОКА ПУСТО</span></div>
+      <div id="status" class="status">Введи название книги, чтобы начать поиск.</div>
+      <div id="results" class="results"></div>
+    </section>
+
+    <section id="detail" class="detail hidden" aria-live="polite">
+      <div class="detail-cover" id="detailCover"><span>📖</span></div>
+      <div class="detail-content">
+        <div class="small-label">КНИГА В ФОКУСЕ</div>
+        <h2 id="detailTitle"></h2>
+        <p class="author" id="detailAuthor"></p>
+        <p class="description" id="detailDescription"></p>
+        <div class="audio-controls">
+          <button id="listenButton" class="listen">▶ Слушать содержание</button>
+          <button id="pauseButton" class="secondary" disabled>Ⅱ Пауза</button>
+          <button id="stopButton" class="secondary" disabled>■ Стоп</button>
+        </div>
+        <p class="audio-hint" id="audioHint">Озвучивание использует голос, доступный на твоём устройстве.</p>
+      </div>
+    </section>
+  </main>
+  <footer><span>✦ Литература + вайб</span><span>Открывай новые истории</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
